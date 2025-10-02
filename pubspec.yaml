@@ -1,0 +1,25 @@
+name: photography_studio_app
+description: A simple Flutter app for a photography studio.
+
+environment:
+  sdk: ">=2.12.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  flutter_staggered_grid_view: ^0.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets: 
+    - assets/stack_bg.jpg
+    - assets/profile.jpg
+    - assets/photo1.jpg
+    - assets/photo2.jpg
+    - assets/photo3.jpg
+    - assets/photo4.jpg
